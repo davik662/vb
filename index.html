@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Programmer & Hacker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Matrix Background Effect -->
+    <div id="matrix-bg"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">DEV.HACKER</span>
+                <span class="logo-bracket">/&gt;</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Главная</a></li>
+                <li><a href="#about" class="nav-link">О себе</a></li>
+                <li><a href="#skills" class="nav-link">Навыки</a></li>
+                <li><a href="#projects" class="nav-link">Проекты</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <span class="terminal-button red"></span>
+                    <span class="terminal-button yellow"></span>
+                    <span class="terminal-button green"></span>
+                    <span class="terminal-title">terminal@hacker:~$</span>
+                </div>
+                <div class="terminal-body">
+                    <p class="terminal-line">
+                        <span class="prompt">root@system:~$</span>
+                        <span class="command" id="typewriter"></span>
+                        <span class="cursor">|</span>
+                    </p>
+                    <p class="terminal-output">
+                        Добро пожаловать в мир IT программирования и хакинга
+                    </p>
+                </div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="glitch" data-text="IT PROGRAMMER">IT PROGRAMMER</span>
+                    <span class="separator">&</span>
+                    <span class="glitch" data-text="ETHICAL HACKER">ETHICAL HACKER</span>
+                </h1>
+                <p class="hero-description">
+                    Создаю код, который меняет мир. Исследую системы, находя их уязвимости для создания более безопасного цифрового пространства.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">Мои проекты</button>
+                    <button class="btn-secondary">Связаться</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span>
+                О себе
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Я IT программист и этичный хакер с многолетним опытом разработки и тестирования безопасности. 
+                        Моя миссия - создавать инновационные решения и обеспечивать кибербезопасность в цифровом мире.
+                    </p>
+                    <p>
+                        Специализируюсь на веб-разработке, мобильных приложениях, пентестинге и анализе уязвимостей. 
+                        Постоянно изучаю новые технологии и методы защиты информации.
+                    </p>
+                    <ul class="about-list">
+                        <li>Разработка веб-приложений</li>
+                        <li>Тестирование на проникновение</li>
+                        <li>Анализ уязвимостей</li>
+                        <li>Реверс-инжиниринг</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="code-block">
+                        <div class="code-header">
+                            <span>hacker.py</span>
+                        </div>
+                        <pre class="code-content">
+<span class="code-comment"># Этичный хакинг</span>
+<span class="code-keyword">class</span> <span class="code-class">EthicalHacker</span>:
+    <span class="code-keyword">def</span> <span class="code-function">__init__</span>(<span class="code-keyword">self</span>):
+        <span class="code-keyword">self</span>.skills = [
+            <span class="code-string">'Python'</span>,
+            <span class="code-string">'JavaScript'</span>,
+            <span class="code-string">'Cybersecurity'</span>,
+            <span class="code-string">'Penetration Testing'</span>
+        ]
+    
+    <span class="code-keyword">def</span> <span class="code-function">secure_the_world</span>(<span class="code-keyword">self</span>):
+        <span class="code-keyword">return</span> <span class="code-string">'Making digital world safer'</span>
+                        </pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span>
+                Технические навыки
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Программирование</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C++</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Кибербезопасность</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Penetration Testing</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Network Security</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Forensics</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Reverse Engineering</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Инструменты</h3>
+                    <div class="tools-grid">
+                        <div class="tool-item">Kali Linux</div>
+                        <div class="tool-item">Metasploit</div>
+                        <div class="tool-item">Burp Suite</div>
+                        <div class="tool-item">Nmap</div>
+                        <div class="tool-item">Wireshark</div>
+                        <div class="tool-item">Docker</div>
+                        <div class="tool-item">Git</div>
+                        <div class="tool-item">VS Code</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span>
+                Проекты
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Security Scanner</h3>
+                        <div class="project-links">
+                            <a href="#" class="project-link">GitHub</a>
+                            <a href="#" class="project-link">Demo</a>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        Автоматизированный сканер уязвимостей веб-приложений с GUI интерфейсом и детальными отчетами.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Tkinter</span>
+                        <span class="tech-tag">Requests</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Network Analyzer</h3>
+                        <div class="project-links">
+                            <a href="#" class="project-link">GitHub</a>
+                            <a href="#" class="project-link">Demo</a>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        Инструмент для анализа сетевого трафика с возможностью обнаружения аномалий и подозрительной активности.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Scapy</span>
+                        <span class="tech-tag">Machine Learning</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Secure Chat App</h3>
+                        <div class="project-links">
+                            <a href="#" class="project-link">GitHub</a>
+                            <a href="#" class="project-link">Demo</a>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        Зашифрованный мессенджер с end-to-end шифрованием и возможностью самоуничтожения сообщений.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Socket.io</span>
+                        <span class="tech-tag">Cryptography</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04.</span>
+                Связаться со мной
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Давайте работать вместе</h3>
+                    <p>
+                        Готов к новым вызовам в области разработки и кибербезопасности. 
+                        Свяжитесь со мной для обсуждения проектов или сотрудничества.
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <span class="contact-icon">📧</span>
+                            <span>developer@hacker.com</span>
+                        </div>
+                        <div class="contact-method">
+                            <span class="contact-icon">📱</span>
+                            <span>+7 (xxx) xxx-xx-xx</span>
+                        </div>
+                        <div class="contact-method">
+                            <span class="contact-icon">📍</span>
+                            <span>Россия</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Сообщение" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 IT Programmer & Hacker. Все права защищены.</p>
+            <div class="social-links">
+                <a href="#" class="social-link">GitHub</a>
+                <a href="#" class="social-link">LinkedIn</a>
+                <a href="#" class="social-link">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
